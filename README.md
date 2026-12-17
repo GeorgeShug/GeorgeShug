@@ -1,11 +1,16 @@
+<div align="center">
+  <img src="./banner-ryukyu-tech.png" alt="Ryukyu Technology Banner" width="100%">
+</div>
+
+
 
 <div align="center">
 
-# GEORGE SHUG SAKIHAMA
 
-**SOFTWARE · INDUSTRIAL AUTOMATION · AI**
 
-*Connecting Technology, Intelligence and Industry.*
+
+
+
 
 和 — Harmony
 
