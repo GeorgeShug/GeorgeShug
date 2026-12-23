@@ -90,6 +90,19 @@ Open to junior software development and technology opportunities.
 - Human-Centered Design
 - Industry 4.0
 
+
+---
+
+## Ryukyu Contribution City
+
+<div align="center">
+
+![3D visualization of GitHub contributions](profile-3d-contrib/profile-night-view.svg)
+
+*Building the future, one contribution at a time.*
+
+</div>
+
 ---
 
 <div align="center">
